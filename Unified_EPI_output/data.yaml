@@ -1,0 +1,10 @@
+path: C:\Users\azizb\OneDrive - SUPCOM\Bureau\projet_c_v\Unified_EPI_output
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: helmet
+  1: vest
+  2: head
+  3: person
+nc: 4
